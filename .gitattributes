@@ -1,0 +1,9 @@
+# Keep contributor tooling and adapter-test dependencies out of dbt Hub archives.
+/.github export-ignore
+/.python-version export-ignore
+/integration_tests export-ignore
+/pyproject.toml export-ignore
+/run_test.sh export-ignore
+/supported_adapters.env export-ignore
+/tox.ini export-ignore
+/uv.lock export-ignore
